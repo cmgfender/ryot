@@ -12,6 +12,7 @@ written for an earlier version of Ryot, so check each project's instructions and
 [backup](/self-hosting/backups) before you use one.
 
 - [TV Time](https://github.com/SirMartin/TvTimeToRyot) by [@SirMartin](https://github.com/SirMartin)
+- [Vestigo](https://github.com/cmgfender/playtracker) by [@cmgfender](https://github.com/cmgfender)
 - [WerStreamt.es](https://github.com/DoPri/werstreamtes-to-ryot) by [@DoPri](https://github.com/DoPri)
 
 Built an importer of your own? Add it to this page with a pull request; see
