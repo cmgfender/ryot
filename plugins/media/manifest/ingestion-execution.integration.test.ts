@@ -151,6 +151,7 @@ layer(pluginLoadLayer, { excludeTestServices: true })((test) => {
 					grouvee: ["giantBombApiKey"],
 					hardcover: ["hardcoverApiKey"],
 					igdb: ["twitchClientId", "twitchClientSecret"],
+					vestigo: ["twitchClientId", "twitchClientSecret"],
 					spotify: ["spotifyClientId", "spotifyClientSecret"],
 					"trakt (list)": ["tmdbAccessToken", "traktClientId"],
 					"trakt (user)": ["tmdbAccessToken", "traktClientId"],

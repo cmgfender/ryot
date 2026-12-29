@@ -22,7 +22,7 @@ export const gameCompletionExtents = ["mainStory", "mainAndExtras", "completioni
 
 export const GameCompletionExtent = Schema.Literals(gameCompletionExtents);
 
-type GameCompletionExtent = typeof GameCompletionExtent.Type;
+export type GameCompletionExtent = typeof GameCompletionExtent.Type;
 
 const TimeToBeatSchema = Schema.Struct({
 	mainStory: optionalNumber,

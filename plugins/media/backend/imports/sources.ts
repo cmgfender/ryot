@@ -500,6 +500,14 @@ export const mediaImportSources = (
 			name: catalogMessage("import-source.media-tracker.name"),
 			description: catalogMessage("import-source.media-tracker.description"),
 		},
+		{
+			slug: "vestigo",
+			providers: ["video-game.igdb"],
+			exportHelp: importDocs("vestigo"),
+			inputSchema: apiKeyInputSchema("Vestigo"),
+			name: catalogMessage("import-source.vestigo.name"),
+			description: catalogMessage("import-source.vestigo.description"),
+		},
 	] as const
 ).map(({ providers, ...source }) =>
 	Object.assign(source, {

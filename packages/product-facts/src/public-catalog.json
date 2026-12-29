@@ -50,6 +50,13 @@
 			"docsPath": "/importing/netflix"
 		},
 		{
+			"section": "Video games",
+			"name": "Vestigo",
+			"description": "Games, playtime, statuses, ratings and notes.",
+			"website": true,
+			"docsPath": "/importing/vestigo"
+		},
+		{
 			"section": "Music",
 			"name": "Spotify",
 			"description": "Every song you listened to the end, from your history.",

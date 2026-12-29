@@ -33,6 +33,10 @@ const imports: Readonly<
 		section: "Movies and shows",
 		description: "Viewing activity, ratings and My List.",
 	},
+	"ryot/media:vestigo": {
+		section: "Video games",
+		description: "Games, playtime, statuses, ratings and notes.",
+	},
 	"ryot/media:spotify": {
 		section: "Music",
 		description: "Every song you listened to the end, from your history.",

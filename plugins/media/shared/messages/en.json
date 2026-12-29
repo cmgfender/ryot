@@ -1174,6 +1174,11 @@
 		"message": "Trakt",
 		"description": "Name of the Trakt service; usually not translated."
 	},
+	"import-source.vestigo.description": "Import video games, playtime, statuses, ratings, and notes from Vestigo",
+	"import-source.vestigo.name": {
+		"message": "Vestigo",
+		"description": "Name of the Vestigo service; usually not translated."
+	},
 	"import-source.watcharr.description": "Import movies, shows, episode history, reviews, and collections from Watcharr",
 	"import-source.watcharr.name": {
 		"message": "Watcharr",

@@ -24,6 +24,7 @@ export const mediaSources = defineExecutableAlternatives({
 		grouvee: source("import.grouvee"),
 		netflix: source("import.netflix"),
 		spotify: source("import.spotify"),
+		vestigo: source("import.vestigo"),
 		youtube: source("import.youtube"),
 		jellyfin: source("import.jellyfin"),
 		watcharr: source("import.watcharr"),

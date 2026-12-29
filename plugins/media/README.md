@@ -776,7 +776,7 @@ fresh import without reattaching its old answers.
 | Media history | `shared/media-history.ts` document: a JSON array of provider titles (`entitySchemaSlug`, `providerSlug`, `externalId`, `title`), each with events (`eventSchemaSlug`, UTC `occurredAt`, optional `UnresolvedEpisodeRef` `episode`, `properties`). Event schemas validate properties at write time; an episode the populated parent lacks fails per event.                                                                                                                                                                                                                                                                                                   |
 
 Rating scales belong to each source, not the rating value: Goodreads, StoryGraph, Hardcover, and
-Grouvee use five points; MyAnimeList and Watcharr use ten; AniList exports use 100. MyAnimeList and
+Grouvee use five points; MyAnimeList, Watcharr, and Vestigo use ten; AniList exports use 100. MyAnimeList and
 AniList imports write one cumulative progress event per entry with an episode or chapter `position`;
 AniList volumes ride on a chapter position as its `volume` context, and volume-only progress (zero
 chapters, some volumes) writes a volume position, as MyAnimeList `my_read_volumes` does. IMDb imports write no consumption source. Jellyfin imports keep played items without a

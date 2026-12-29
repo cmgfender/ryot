@@ -1,0 +1,52 @@
+---
+title: Vestigo
+description: Import your games, playtime, statuses, ratings and notes from a Vestigo server.
+sidebar:
+  order: 10
+---
+
+import { Steps } from "@astrojs/starlight/components";
+
+import PrivateServerAccess from "../../../components/PrivateServerAccess.astro";
+
+Bring over the games you track in [Vestigo](https://github.com/cmgfender/playtracker): their status,
+playtime, dates, ratings and notes. Your favorites are also added to a collection named
+**Favorites**.
+
+- Games marked **Beaten** come across as finished with the main story, and games marked **Completed** as
+  finished completely.
+- Games you played but gave no status are marked as playing if you played them recently, and as on
+  hold otherwise. Games you own but never played aren't imported.
+- Only dates you set in Vestigo are used. The dates it suggests, and the hours it assumes for
+  consoles that don't report any, are left out.
+- If two of your games are the same game on IGDB, such as two editions, only the one you played most
+  is imported.
+
+## Before you start
+
+- Your server administrator needs to have set up IGDB (through Twitch). See
+  [Video games](/self-hosting/providers/video-games).
+- Vestigo needs its own IGDB connection too, because Ryot recognizes your games by their IGDB ID.
+- Create an API token in Vestigo under **Settings**, **TV, calendar & API tokens**. A read-only token
+  is enough.
+
+<PrivateServerAccess server="Vestigo" />
+
+## Import your games
+
+<Steps>
+
+1. In Ryot, open **Settings**, then **Import data**. Select **Start an import** and choose
+   **Vestigo**.
+2. Enter your Vestigo address under **Server URL**, such as `https://vestigo.example.com`, and your
+   token under **API key**.
+3. If your Vestigo server uses a self-signed certificate, turn on **Allow insecure connections**.
+4. Select **Continue**, then **Start import**.
+
+</Steps>
+
+## If something goes wrong
+
+**"This entry has no ID Ryot can match to a title."**
+Vestigo hasn't matched that game to IGDB. Match it there and import again, or add the game in Ryot
+yourself.
